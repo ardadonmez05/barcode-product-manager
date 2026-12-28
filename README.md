@@ -41,6 +41,7 @@ lib/
 │   └── home_screen.dart
 └── widgets/
     └── product_form_dialog.dart
+```
 
-
-Authors: Arda Dönmez, Harun Behlül Pınarlı
+## Authors:
+Arda Dönmez, Harun Behlül Pınarlı
